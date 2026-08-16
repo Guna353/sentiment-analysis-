@@ -9,7 +9,7 @@ def analyze_sentiment(text):
     result = sentiment_pipeline(text)[0]
     label = result['label']
     score = round(result['score'] * 100, 2)
-    return f"📝 Sentiment: **{label}** (Confidence: {score}%)"
+    return f" Sentiment: **{label}** (Confidence: {score}%)"
 
 
 interface = gr.Interface(
